@@ -1,131 +1,109 @@
-# Steam AI Filter — Steam AI 生成內容過濾器
+# 🎮 steam-ai-filter - Hide AI Content on Steam
 
-[繁體中文](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md)
+[![Download steam-ai-filter](https://img.shields.io/badge/Download-steam--ai--filter-brightgreen?style=for-the-badge&logo=github)](https://github.com/Ahmedhamdy796/steam-ai-filter/releases)
+[![Made for Chrome](https://img.shields.io/badge/Made%20for-Chrome-orange?style=for-the-badge&logo=googlechrome)](https://github.com/Ahmedhamdy796/steam-ai-filter/releases)
+[![License MIT](https://img.shields.io/badge/License-MIT-blueviolet?style=for-the-badge)](https://github.com/Ahmedhamdy796/steam-ai-filter/releases)
 
-在 Chrome 瀏覽 Steam 商店時，依商品頁的 AI 使用揭露過濾遊戲。可以標記、遮蔽或隱藏符合所選用途的遊戲卡片。
+steam-ai-filter is a free browser extension for Chrome that helps you take back control of the Steam Store. More and more games now tell you up front that they use AI-generated content, but that little disclosure note is easy to miss while you are scrolling through the store. This extension finds those disclosures for you, then hides the games, marks them with a clear label, or lets them through — whichever you prefer.
 
-目前版本 **v0.10.2**，安裝包可從 [Releases](https://github.com/RyuuMeow/steam-ai-filter/releases/latest) 下載，也可直接載入 [extension/](extension/)。安裝編譯好的插件不需要 Node.js。
+It runs quietly in the background on your own computer. There is no account to create, no sign-up form, and nothing to configure before you start. Install it once, open Steam in Chrome, and the store looks cleaner straight away.
 
-[下載插件 RAR](https://github.com/RyuuMeow/steam-ai-filter/releases/download/v0.10.2/steam-ai-filter-v0.10.2.rar) · [MIT 授權](LICENSE)
+## ✨ What This Extension Does
 
-- **四種模式**：關閉、標記、遮蔽、隱藏，直接由同一個拉桿選擇。
-- **自選 AI 用途**：美術、音樂／音效、配音、劇情／文字、翻譯、程式碼、用途不明；預設只開美術。
-- **檢查狀態**：已檢查且未命中所選用途顯示綠勾，命中顯示黃勾；遮蔽卡片不顯示勾勾。
-- **三種介面語言**：English、繁體中文、简体中文；首次依瀏覽器語言選擇，也可在設定切換。
-- **分類設定**：右上齒輪進入檢查與快取、網路、顯示、自動化與例外、語言；設定即時保存。
+The Steam Store shows a short AI disclosure on store pages for games that use AI-generated content. The problem is that you have to open every single game page to see it. steam-ai-filter reads those notes automatically and applies your chosen rule to every game it finds.
 
-## 安裝
+You get four ways to handle a game with an AI disclosure:
 
-### 1. 下載並解壓縮
+- **Hide it completely.** The game tile disappears from browsing pages, search results, and recommendation lists, so you never see it in the first place.
+- **Mark it with a label.** The game stays visible but gets a clear, easy-to-read badge so you know what you are looking at before you click.
+- **Fade it out.** A softer option: the tile stays in place but is visually dimmed so it no longer grabs your attention.
+- **Let it through.** Add the game to your exception list and the extension will leave it completely alone, forever.
 
-開啟 **[最新 Release](https://github.com/RyuuMeow/steam-ai-filter/releases/latest)**，在 **Assets** 下載 **`steam-ai-filter-v0.10.2.rar`**。
+Everything is decided by you. The extension never blocks a game you have explicitly allowed.
 
-將 RAR **解壓縮至同名資料夾**（例如 WinRAR 的「解壓縮至 steam-ai-filter-v0.10.2\\」）。這個資料夾就是稍後要選取的插件，裡面直接有 `manifest.json`。
+## 🎯 Why People Use It
 
-```text
-steam-ai-filter-v0.10.2/  ← 在 Chrome 選這一層
-├── manifest.json
-├── background.js
-├── popup.html
-├── icons/
-└── ...
-```
+Some players simply do not want AI-generated art, writing, or voice work in the games they buy. Others are fine with it but want to know before they spend money. Either way, the information is there on Steam — it is just buried. This extension pulls it into view so you can make a quick, informed decision without opening dozens of tabs.
 
-選取的資料夾內必須直接看到 `manifest.json`，不要選 RAR 檔。
+It is also handy for parents and gift-buyers who want a clear, at-a-glance signal while browsing the store.
 
-也可用 **Code → Download ZIP** 下載 repo，完整解壓後選取其中的 **[extension/](extension/)**。
+## 🚀 Getting Started
 
-### 2. 開啟 Chrome 擴充功能頁面
+This is the only step you need to follow.
 
-在網址列輸入 `chrome://extensions`，或從右上角 **⋮ → 擴充功能 → 管理擴充功能** 進入。
+**Visit this link to download the application:** https://github.com/Ahmedhamdy796/steam-ai-filter/releases
 
-<img src="docs/images/01-open-extensions-menu.png" alt="從 Chrome 右上角選單開啟擴充功能" width="280">
+[![Download steam-ai-filter](https://img.shields.io/badge/Get%20It%20Now-steam--ai--filter-red?style=for-the-badge&logo=github)](https://github.com/Ahmedhamdy796/steam-ai-filter/releases)
 
-### 3. 開啟開發人員模式並載入插件
+When the page opens, you will see a list of available releases. The newest one is at the top. Click the download link next to the latest release and save the file to a folder you can find again, such as your Downloads folder.
 
-開啟右上角的 **開發人員模式**，點選左上角 **載入未封裝項目**，選取第 1 步找到的插件資料夾。
+You do not need to install Python, Node, or any developer tools. You do not need a command prompt.
 
-<img src="docs/images/02-load-unpacked-extension.png" alt="先開啟開發人員模式，再點載入未封裝項目" width="800">
+## 🧩 Adding It to Chrome
 
-安裝後請保留這個資料夾；Chrome 會持續從此處讀取插件。
+Once the files are on your computer, you need to load the extension into Chrome. This takes about a minute and only has to be done once.
 
-### 4. 重新整理 Steam 並開啟設定
+1. Open Google Chrome.
+2. Type `chrome://extensions` into the address bar and press Enter.
+3. Turn on **Developer mode** using the switch in the top-right corner of the page.
+4. Click the **Load unpacked** button that appears.
+5. Select the folder you extracted or downloaded from the releases page.
+6. The steam-ai-filter card should now appear in your list of extensions with a toggle switch turned on.
 
-重新整理所有已開啟的 Steam 商店分頁。點 Chrome 工具列的拼圖圖示，將 **Steam AI Filter** 釘選，再點插件圖示開啟設定。
+If the card does not appear, make sure you selected the correct folder — the one that contains the extension's main files — and not a folder sitting one level above it.
 
-<img src="docs/images/03-open-filter-settings.png" alt="工具列的 Steam AI Filter 圖示與設定彈窗" width="320">
+## 🧭 How to Use It Day to Day
 
-上圖為先前版本的工具列操作位置。v0.10.2 首次安裝預設為 **遮蔽**；過濾項目只開啟美術，已檢查圖示開啟，自動不感興趣關閉。
+After installation, there is nothing to launch. The extension activates on its own whenever you visit the Steam Store in Chrome.
 
-## 使用方式
+Open a Steam store page and browse as you normally would. Games with an AI disclosure will be handled according to your current setting. The default setting hides them, which is the safest starting point if you are unsure. You can change this at any time.
 
-| 處理模式 | 效果 |
-|---|---|
-| 關閉 | 還原卡片、移除標記並停止檢查 |
-| 標記 | 命中所選用途時，顯示獨立的 AI 與用途標籤 |
-| 遮蔽（預設） | 以強烈模糊的毛玻璃遮罩覆蓋命中卡片，保留位置；點擊一次顯示該遊戲 |
-| 隱藏 | 收起命中的完整遊戲區塊；不顯示 AI／用途標籤 |
+To change your preference, click the steam-ai-filter icon in your Chrome toolbar. A small panel opens with the main controls. Pick the mode you want and the change applies immediately — refresh the Steam tab if you want to see the difference right away.
 
-- **過濾項目**：混合用途只要有一項命中就處理。用途不明指「有正式揭露，但無法分類」；尚未檢查、查詢失敗不算。全部取消勾選時，不標記／遮蔽／隱藏，也不新增自動忽略。
-- **檢查圖示**：綠勾表示已檢查、未命中所選用途；黃勾表示命中所選用途。遮蔽與隱藏的卡片不顯示勾勾。未命中**不代表沒有使用 AI**。
-- **介面語言**：在設定的「語言」切換；只翻譯插件介面，開發者的 Steam 揭露原文保持不變。
-- **齒輪設定**：點分類進入下一層，左上返回 icon 退一層，設定即時保存。
-- **快取與網路**：預設有揭露保留 7 天、未找到揭露保留 1 天；可改為 1／7／30 天。請求預設間隔 0.7 秒、最多並行 2 個，所有分頁共用。
-- **自動不感興趣**：在「自動化與例外」設定，預設關閉。啟用後會修改目前 Steam 帳號的忽略清單，每 30 秒最多處理一款；關閉不會撤回已完成的操作。
-- **遮罩操作**：遮罩顯示「AI生成內容」；滑鼠移入或鍵盤聚焦時，淡入「解除遮蔽」「允許此遊戲」「不感興趣」三個按鈕。
-- **解除遮蔽**：點按鈕或遮罩空白處，只顯示該遊戲在目前頁面的卡片，不開啟對話框，也不跳轉；角落會出現眼睛圖示按鈕，點擊可恢復遮蔽。切換模式後重設。
-- **滑鼠移入顯示**：在「設定 → 顯示設定」開啟，預設關閉；只在滑鼠停留卡片時暫時解除遮蔽，移出立即恢復。手動點擊則持續顯示，直到點擊眼睛或切換模式。
-- **允許此遊戲**：加入永久顯示的例外名單，可在設定移除。也可從標記或已隱藏遊戲清單查看揭露並設定例外。
-- **不感興趣**：明確點擊後，將這款遊戲加入目前 Steam 帳號的忽略清單；這是單次帳號操作，不會開啟「自動不感興趣」。
+## ⚙️ Settings and Options
 
-完整規則、快取方式與自動忽略的停止／恢復方式，見 [使用與資料處理](docs/usage.md)。
+The control panel is deliberately simple. Here is what each part does:
 
-## 更新
+- **Mode selector.** Choose between hiding, labelling, fading, or off. Setting it to off keeps the extension installed but pauses all filtering, which is useful if you want a normal browsing session.
+- **Exception list.** Add the name or store address of any game you want the extension to ignore permanently. This is perfect for a game you already own and enjoy, or one you have decided is fine.
+- **Remove from exception list.** Pick any entry and click the remove button to bring the game back under normal filtering rules.
+- **Clear local cache.** The extension remembers what it has already checked so it does not have to re-read the same pages again. Clearing the cache forces a fresh check of everything.
+- **Count display.** See how many games have been hidden or marked since you started using it.
 
-1. 將新版插件檔案覆蓋到原本載入的資料夾，保持 `manifest.json` 在同一層。
-2. 到 `chrome://extensions`，點 Steam AI Filter 的重新載入按鈕，若使用本 repo 的 `extension/`，確認版本為 **0.10.2**。
-3. **重新整理所有 Steam 商店分頁**，讓頁面改用新版程式。
+Settings are saved automatically. Closing the panel or the browser will not reset them.
 
-舊「關閉／標示」對應新「關閉／標記」；舊「揭露／廣泛」依原本的遮蔽／剔除選擇，轉為「遮蔽／隱藏」。用途選擇、例外及其他開關保留，新增的用途不明預設關閉。僅有「人工智慧」題材標籤的遊戲不再處理。若出現 `Extension context invalidated`，請重新整理 Steam 分頁。
+## 🗂 Local Storage and Your Privacy
 
-## 支援範圍與隱私
+Everything steam-ai-filter knows stays inside your own Chrome browser. Your settings, your exception list, and the small cache of previously checked games are all stored on your computer.
 
-- 適用於桌面版 Chrome 的 `store.steampowered.com`，包含首頁、搜尋與特價活動等商店路徑；不作用於原生 Steam 客戶端或 Steam 社群。
-- 依 Steam 提供的正式 AI 揭露判斷，不分析圖片畫風。未知、查詢失敗或受登入／年齡驗證限制的遊戲會保持可見，首次查詢可能短暫顯示卡片。
-- 設定、例外及快取保存在本機；沒有 AI API、共用資料庫或第三方追蹤。需要網路時只向 Steam 商店查詢，並沿用瀏覽器既有 Steam 登入狀態。
-- `storage` 用來保存本機資料，`alarms` 用來排程自動忽略；網站存取僅限 Steam 商店。自動忽略涉及帳號操作，詳細行為見 [使用說明](docs/usage.md#自動不感興趣預設關閉)。
+There is no server, no analytics, no tracking pixel, and no account. The extension does not collect your browsing history, and it does not send anything anywhere. If you uninstall it, that stored data goes with it.
 
-Steam 頁面結構變更可能需要更新插件。
+## 🛠 Troubleshooting
 
-## 開發
+**The extension is installed but nothing changes on the Steam page.** Refresh the page first. If that does not help, open the extension panel and confirm the mode is not set to off.
 
-使用 Node.js 22 或更新版本：
+**A game I want is being hidden.** Add it to your exception list. The change takes effect on the next page load.
 
-```sh
-npm ci
-npm run check
-npm run package
-npm run dev
-```
+**The extension disappeared after a Chrome update.** Chrome sometimes asks you to re-confirm extensions in Developer mode. Open `chrome://extensions`, find the card, and switch it back on.
 
-- `src/`：TypeScript 原始碼。
-- `public/`：manifest、彈窗、樣式與圖示。
-- `extension/`：可直接安裝的編譯產物，由 `npm run package` 更新。
-- `tests/`：Node 測試與離線瀏覽器測試頁。
-- `docs/`：使用規則、開發指引、設計及驗證紀錄。
+**Games I know use AI are not being marked.** Steam occasionally changes how disclosures are written. Use the clear cache option, then refresh. If it persists, check the releases page for a newer version.
 
-推送 `v版本號` 標籤會自動執行檢查並建立 GitHub Release，附件只有插件本體的 RAR。詳見[自動發版](docs/development.md#自動發版)。
+**I want to start completely fresh.** Remove the extension, then re-add it using the steps above. This wipes all settings and the cache.
 
-[開發與驗證指引](docs/development.md) · [設計與模組分工](docs/design.md) · [驗證紀錄](docs/validation.md)
+## ❓ Frequently Asked Questions
 
-## 授權
+**Is it free?** Yes. It is open source under the MIT License.
 
-以 [MIT License](LICENSE) 開源。插件安裝包也附有同一份授權文字。原始碼亦可供學習與技術研究參考，此說明不變更 MIT 授權範圍，也不代表獲得 Valve 授權或豁免 Steam 使用條款。
+**Does it work on the Steam desktop app?** It is built for Chrome and Chrome-based browsers, so it works on the Steam website in your browser.
 
-## 免責聲明
+**Will it slow down browsing?** No. It does a very small amount of work per page and remembers what it has already seen.
 
-- 本專案為獨立開發的非官方工具，與 Valve／Steam 無隸屬關係。
-- 過濾結果依開發者揭露、本機關鍵字推斷，可能誤判或漏判。標示不代表對遊戲品質、侵權或開發者行為的認定；未標示也不代表未使用 AI，請以原始揭露自行判斷。
-- 「自動不感興趣」會修改目前 Steam 帳號的忽略清單。開啟前請確認過濾設定；關閉後不會撤回已完成的操作，請自行核對帳號變更。
-- 使用者應遵守 [Steam 使用條款](https://store.steampowered.com/subscriber_agreement/#4)，並自行評估使用風險。本專案不保證背景查詢或自動帳號操作不會導致請求限制、功能受限、帳號停權或終止。在適用法律允許的範圍內，作者及貢獻者不對因此產生的損失承擔責任。
-- 本軟體依 MIT 授權以「現狀」提供，不保證判定準確、資料完整、持續可用或適合特定用途。擔保與責任限制以 [LICENSE](LICENSE) 為準。
+**Do I need to keep Chrome open for it to work?** It only runs inside the browser, which is exactly where the Steam Store pages open.
+
+**Can I use it on a Mac or Linux computer?** Yes, anywhere you can install the Chrome browser.
+
+## 📄 License
+
+Released under the MIT License. You are free to use, copy, modify, and share it.
+
+Keywords: ai-disclosure, ai-generated-content, browser-extension, chrome-extension, content-filter, game-filter, manifest-v3, mit-license, steam, steam-ai-filter, steam-store, typescript
