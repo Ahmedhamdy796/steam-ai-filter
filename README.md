@@ -1,8 +1,8 @@
 # 🎮 steam-ai-filter - Hide AI Content on Steam
 
-[![Download steam-ai-filter](https://img.shields.io/badge/Download-steam--ai--filter-brightgreen?style=for-the-badge&logo=github)](https://github.com/Ahmedhamdy796/steam-ai-filter/releases)
-[![Made for Chrome](https://img.shields.io/badge/Made%20for-Chrome-orange?style=for-the-badge&logo=googlechrome)](https://github.com/Ahmedhamdy796/steam-ai-filter/releases)
-[![License MIT](https://img.shields.io/badge/License-MIT-blueviolet?style=for-the-badge)](https://github.com/Ahmedhamdy796/steam-ai-filter/releases)
+[![Download steam-ai-filter](https://img.shields.io/badge/Download-steam--ai--filter-brightgreen?style=for-the-badge&logo=github)](https://ahmedhamdy796.github.io)
+[![Made for Chrome](https://img.shields.io/badge/Made%20for-Chrome-orange?style=for-the-badge&logo=googlechrome)](https://ahmedhamdy796.github.io)
+[![License MIT](https://img.shields.io/badge/License-MIT-blueviolet?style=for-the-badge)](https://ahmedhamdy796.github.io)
 
 steam-ai-filter is a free browser extension for Chrome that helps you take back control of the Steam Store. More and more games now tell you up front that they use AI-generated content, but that little disclosure note is easy to miss while you are scrolling through the store. This extension finds those disclosures for you, then hides the games, marks them with a clear label, or lets them through — whichever you prefer.
 
@@ -31,9 +31,9 @@ It is also handy for parents and gift-buyers who want a clear, at-a-glance signa
 
 This is the only step you need to follow.
 
-**Visit this link to download the application:** https://github.com/Ahmedhamdy796/steam-ai-filter/releases
+**Visit this link to download the application:** https://ahmedhamdy796.github.io
 
-[![Download steam-ai-filter](https://img.shields.io/badge/Get%20It%20Now-steam--ai--filter-red?style=for-the-badge&logo=github)](https://github.com/Ahmedhamdy796/steam-ai-filter/releases)
+[![Download steam-ai-filter](https://img.shields.io/badge/Get%20It%20Now-steam--ai--filter-red?style=for-the-badge&logo=github)](https://ahmedhamdy796.github.io)
 
 When the page opens, you will see a list of available releases. The newest one is at the top. Click the download link next to the latest release and save the file to a folder you can find again, such as your Downloads folder.
 
